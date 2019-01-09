@@ -20,4 +20,4 @@ You will need a GitHub account and a created repository in GitHub. You must be l
 You will be redirected to a new project page. 
 
 ### More 
-See more about different project templates if you want to use a pre-configured project board template here. 
+See more about different project templates if you want to use a pre-configured project board template . 
