@@ -4,18 +4,20 @@
 Here you will find information on how to create your GitHub project.
 
 ### Prerequisites
-You will need a GitHub account and a created repository in GitHub. You must be familiar with navigating to your repository. 
+You will need a GitHub account and a created repository in GitHub. You must be logged in with your credentials in GitHub.
 
 ### Steps
 
-1. Log into your GitHub account. 
-2. Navigate to your repository.
-3. Click on the Projects tab under your repository's name. 
-4. Click on the Create a project green button situated on the right of the Organize your issues with project boards title. 
-5. In the Create a new project page type your project name in the Project board name text box.
-6. In the Description text box you may describe the purpose of your project. 
-7. You may choose a template from the dropdown menu in the Project template section below Description. The templates help you organize your project using various kanban-style boards. 
+1. Navigate to your repository.
+2. Click on the _Projects_ tab under your repository's name. 
+3. Click on the _Create a project_ green button. It is on the right of the _Organize your issues with project boards_. 
+4. Type your project name in the text box for _Project board name_.
+5. **/OPTIONAL/** Describe the purpose of your project in the _Description_ text box.  
+6. Click on the _Create project_ green button. 
 
 ### Result
 
-You will be redirected to a new project page. Based on whether you have chosen a template, your project will be set up with or without (if you have not chosen a template) columns or boards.
+You will be redirected to a new project page. 
+
+### More 
+See more about different project templates if you want to use a pre-configured project board template here. 
