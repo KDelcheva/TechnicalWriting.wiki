@@ -24,4 +24,8 @@ You will be redirected to a new project page.
 ### More 
 See more about different project templates if you want to use a pre-configured project board template:
 
-[How to create a GitHub Project using the Kanban template?](https://github.com/KDelcheva/TechnicalWriting/wiki/How-to-Create-a-GitHub-Project-Using-the-Kanban-Template%3F)
+[Pre-configured Project Board Templates](https://github.com/KDelcheva/TechnicalWriting/wiki/Pre-configured-Project-Board-Templates)  
+[How to create a GitHub Project Using the Kanban template?](https://github.com/KDelcheva/TechnicalWriting/wiki/How-to-Create-a-GitHub-Project-Using-the-Kanban-Template%3F)   
+How to create a GitHub Project Using the Automated Kanban?  
+How to create a GitHub Project Using Automated Kanban with Reviews Template?
+
