@@ -4,10 +4,12 @@
 Here you will find information on how to create your GitHub project.
 
 ### Prerequisites
-You will need a GitHub account and a created repository in GitHub. You must be logged in with your credentials in GitHub.
+You will need a GitHub account and a created repository in GitHub.  
+You must be logged in with your credentials in GitHub.
 
 ### Steps
-
+![Here is a graphic picturing the steps for creating a GitHub project.](https://github.com/KDelcheva/TechnicalWriting/blob/master/gitHubGoogle.svg)
+![Here is a graphic picturing the steps to follow to create a new GitHub project.](https://github.com/KDelcheva/TechnicalWriting/blob/master/gitHubProject.png)
 1. Navigate to your repository.
 2. Click on the _Projects_ tab under your repository's name. 
 3. Click on the _Create a project_ green button. It is on the right of the _Organize your issues with project boards_. 
