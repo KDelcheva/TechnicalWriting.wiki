@@ -27,5 +27,5 @@ See more about different project templates if you want to use a pre-configured p
 [Pre-configured Project Board Templates](https://github.com/KDelcheva/TechnicalWriting/wiki/Pre-configured-Project-Board-Templates)  
 [How to create a GitHub Project Using the Kanban template?](https://github.com/KDelcheva/TechnicalWriting/wiki/How-to-Create-a-GitHub-Project-Using-the-Kanban-Template%3F)   
 How to create a GitHub Project Using the Automated Kanban?  
-How to create a GitHub Project Using Automated Kanban with Reviews Template?
+How to create a GitHub Project Using the Automated Kanban with Reviews Template?
 
