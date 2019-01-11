@@ -1,4 +1,4 @@
-## Creating a GitHub Project
+## How to Create a GitHub Project?
 
 ### Summary
 Here you will find information on how to create your GitHub project.
