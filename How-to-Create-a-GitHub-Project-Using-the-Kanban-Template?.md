@@ -1,4 +1,4 @@
-# Creating a GitHub Project using the _Kanban_ template
+# How to Create a GitHub Project Using the _Kanban_ Template?
 
 ## Concept
 Here you will find information about what the Kanban template is used for and the features this template includes.
