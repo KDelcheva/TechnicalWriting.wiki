@@ -16,7 +16,7 @@ You will need to be logged in your GitHub account to create a new repository.
 
 ### Result
 
-You have created your GitHub repository and initialized it with a README file. This repository now exists on GitHub only, not your local computer.  
+You have created your GitHub repository and initialized it with a README file. This repository now exists on GitHub as a remote repository.  
 
 ### More 
 [How to Create a GitHub Project?](https://github.com/KDelcheva/TechnicalWriting/wiki/How-to-Create-a-GitHub-Project%3F)
