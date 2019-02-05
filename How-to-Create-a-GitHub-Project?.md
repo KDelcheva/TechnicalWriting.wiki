@@ -12,10 +12,10 @@ You must be logged in with your credentials in GitHub.
 
 1. Navigate to your repository.
 2. Click on the **_Projects_** tab under your repository's name. 
-3. Click on the **_Create a project_** green button. It is on the right of the **_Organize your issues with project boards_. **
-4. Type your project name in the text box for** _Project board name_**.
+3. Click on the **_Create a project_** green button. It is on the right of the **Organize your issues with project boards.**
+4. Type your project name in the text box for **Project board name**.
 5. **/OPTIONAL/** Describe the purpose of your project in the _Description_ text box.  
-6. Click on the **_Create project_** green button. 
+6. Click on the **Create project** green button. 
 
 ### Result
 
