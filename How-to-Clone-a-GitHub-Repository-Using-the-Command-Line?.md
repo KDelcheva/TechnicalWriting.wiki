@@ -19,7 +19,7 @@ You need to have already created a repository on GitHub. Тhis is the repository
 
 ### Result
 
-The local copy of the GitHub repository is created and the two repos can sync between each other. 
+The local copy of the GitHub repository is created and the two repositories can sync between each other. 
 
 ### More 
-How to Clone a GitHub Repository Using IntelliJ?
+[How to Clone a GitHub Repository Using IntelliJ?](https://github.com/KDelcheva/TechnicalWriting/wiki/How-to-Clone-a-GitHub-Repository-Using-IntelliJ%3F)
